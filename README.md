@@ -1,6 +1,6 @@
 # python-knock
 
-Python の Web バックエンドを、ノック形式で学ぶためのリポジトリ。
+Python の Web バックエンドをノック形式で学ぶためのリポジトリ。
 
 ## 使い方
 
@@ -11,13 +11,13 @@ uv run ruff check                # コードチェック
 uv run ruff format --check       # フォーマット確認
 ```
 
-各ノックのお題は、`knockNN/README.md` に書いている。
+各ノックのお題は `knockNN/README.md` に書いている。
 
 ## ロードマップ
 
 ### Stage 1: Python基礎
 
-目標: 仕様を読んで、関数として実装できる
+目標: 仕様を読み、関数として実装できる
 
 - 変数、型、演算子、文字列操作
 - 条件分岐、ループ
