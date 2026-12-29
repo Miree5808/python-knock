@@ -2,10 +2,18 @@
 
 Python の Web バックエンドをノック形式で学ぶためのリポジトリ。
 
+## 環境構築
+
+```bash
+git clone https://github.com/Miree5808/python-knock.git
+cd python-knock
+uv sync          # 仮想環境を作り、依存パッケージを入れる
+uv run pytest    # テストがすべて成功すれば完了
+```
+
 ## 使い方
 
 ```bash
-uv sync                          # 環境を再現する
 uv run pytest                    # テスト
 uv run ruff check                # コードチェック
 uv run ruff format --check       # フォーマット確認
