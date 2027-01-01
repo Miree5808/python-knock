@@ -88,37 +88,3 @@ get_contact(members, 9)  # "会員がいません"
 5. 引数の一覧は変更しない
 6. 仕様の表をテストする
 7. pytest、`ruff check`、`ruff format --check`、`uv run mypy knock07` がすべて通る
-
-## mypy とは
-
-Python は、型ヒントと違う値が渡されても、そのことをエラーにしない。mypy は、コードを実行せずに型の食い違いを探すツール。
-
-たとえば、次のコードを `bad.py` に保存する。
-
-```python
-def get_length(text: str | None) -> int:
-    return len(text)
-
-
-print(get_length("sato"))  # 4
-print(get_length(None))  # 実行するとここで TypeError
-```
-
-`uv run mypy bad.py` は、実行する前に問題を知らせる。
-
-```
-bad.py:2: error: Argument 1 to "len" has incompatible type "str | None"; expected "Sized"  [arg-type]
-```
-
-`None` の場合を先に分けると、エラーが消える。
-
-```python
-def get_length(text: str | None) -> int:
-    if text is None:
-        return 0
-    return len(text)
-
-
-print(get_length("sato"))  # 4
-print(get_length(None))  # 0
-```
